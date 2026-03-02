@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - JOSOA</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:white;
+    color:rgb(24, 26, 24);
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* BIENVENUE */
+.bienvenue{
+    text-align:center;
+    font-size:36px;
+    font-weight:bold;
+    color:green;
+    margin-top:20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{ opacity:0; transform:translateY(-20px); }
+    to{ opacity:1; transform:translateY(0); }
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#00c853,#69f0ae);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:32px;
+    color:green;
+}
+
+header p{
+    font-size:20px;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-bottom:15px;
+    color:green;
+    font-size:24px;
+}
+
+.profil{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.profil img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid green;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    padding:6px 0;
+    font-size:18px;
+}
+
+.social a{
+    font-size:24px;
+    margin-right:15px;
+    color:green;
+    text-decoration:none;
+}
+
+.social a:hover{
+    color:#00c853;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:green;
+    color:white;
+    margin-top:20px;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bienvenue">
+    BIENVENUE 👋
+</div>
+
+<header>
+    <h1>RANDRIANIAINA Nomenjanahary Josoa</h1>
+    <p>Étudiant Université de Fianarantsoa
+        (Ecole de Management d°Innovation Technologie)
+    </p>
+</header>
+
+<section class="profil">
+    <img src="Profil.jpg" alt="Photo">
+    <div>
+        <h2>À propos de moi</h2>
+        <p>
+            Je suis étudiant à l’Université de Fianarantsoa depuis 2025.
+            Nouveau bachelier 2025 à Ikalamavony.
+            Je m'intéresse à l’informatique et au développement web.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Informations personnelles</h2>
+    <ul>
+        <li><strong>Nom :</strong> RANDRIANIAINA</li>
+        <li><strong>Prénom :</strong> Nomenjanahary Josoa</li>
+        <li><strong>Âge :</strong> 17 ans</li>
+        <li><strong>Date de naissance :</strong> 01 Avril 2008</li>
+        <li><strong>Adresse actuelle :</strong> Andrainjato Fianarantsoa</li>
+        <li><strong>Adresse d’origine :</strong> IKALAMAVONY</li>
+        <li><strong>Université :</strong> Université de Fianarantsoa</li>
+        <li><strong>Formation :</strong> L1 Informatique</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Compétences</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+        <li>JavaScript</li> 
+    </ul>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email : <a href="mailto:josoa1513@gmail.com">josoa1513@gmail.com</a></p>
+    <p>Téléphone : <a href="tel:+261348456484">0348456484</a></p>
+</section>
+
+<section>
+<h2>Contact & Réseaux Sociaux</h2>
+<div class="social">
+<a href="https://www.facebook.com/profile.php?id=61587897921380" target="_blank"><i class="fab fa-facebook"></i></a>
+<a href="https://www.linkedin.com/in/josoa-fj-32244a3aa" target="_blank"><i class="fab fa-linkedin"></i></a>
+</div>
+</section>
+<footer>
+    <p>© 2026 - josoa fj</p>
+</footer>
+
+</body>
+</html>
+
